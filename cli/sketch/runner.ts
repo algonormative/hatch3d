@@ -15,7 +15,8 @@ type ChildResponse<T> = { ok: true; value: T } | { ok: false; retry?: 'withholdT
 function run<T>(mode: 'inspect' | 'render', options: RenderOptions): Promise<T> {
   const { entry, params, seed, finishing, format, signal } = options;
   if (typeof entry !== 'string' || !entry.trim()) return Promise.reject(new SketchRunnerError('invalid_entry', 'Entry must be a file path'));
-  const timeoutMs = options.timeoutMs ?? 30_000;
+  // (SKETCH_TIMEOUT_MS raises the default for slow sketches rendered through finalize and print-queue, which pass none.)
+  const timeoutMs = options.timeoutMs ?? (Number(process.env.SKETCH_TIMEOUT_MS) || 30_000);
   if (!Number.isFinite(timeoutMs) || timeoutMs <= 0) return Promise.reject(new SketchRunnerError('invalid_timeout', 'Timeout must be a positive number of milliseconds'));
   if (signal?.aborted) return Promise.reject(new SketchRunnerError('aborted', 'Sketch render was aborted'));
   // Vitest rewrites import.meta.url to a virtual module URL; the CLI uses the file URL.

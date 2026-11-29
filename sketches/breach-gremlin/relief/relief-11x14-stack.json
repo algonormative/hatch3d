@@ -1,0 +1,13 @@
+{
+  "title": "Breach / Gremlin: Idol in Relief, 11 x 14 in (the gold-yellow behind, the black in front)",
+  "out": ".sketch-output/finalize/gremlin-relief-11x14",
+  "edition": 1,
+  "page": { "width": 279.4, "height": 355.6, "margin": 11 },
+  "border": { "style": "cropmarks", "pen": "cut" },
+  "defaults": { "center": "none", "mergeSameColor": false, "trialInks": true, "gelSpeed": true },
+  "params": { "variant": "portal-converge" },
+  "pieces": [
+    { "name": "gremlin-relief-11x14-gold", "title": "Idol in Relief (11 x 14): gold-yellow sheet", "sketch": "sketches/breach-gremlin/relief/sketch-11x14.ts", "seed": 0, "assembly": "gremlin-relief", "params": { "ply": "gold" } },
+    { "name": "gremlin-relief-11x14-black", "title": "Idol in Relief (11 x 14): black sheet", "sketch": "sketches/breach-gremlin/relief/sketch-11x14.ts", "seed": 0, "assembly": "gremlin-relief", "params": { "ply": "black" } }
+  ]
+}
