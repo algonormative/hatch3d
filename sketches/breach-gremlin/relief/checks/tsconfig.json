@@ -1,0 +1,6 @@
+{
+  "extends": "../../../../tsconfig.sketch.json",
+  "compilerOptions": { "noEmit": true, "incremental": false, "composite": false, "typeRoots": ["../../../../node_modules/@types"] },
+  "include": ["../**/*.ts"],
+  "exclude": []
+}

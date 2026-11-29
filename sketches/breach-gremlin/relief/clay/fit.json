@@ -1,0 +1,83 @@
+{
+  "_": "How each clay render in this folder is put on the sheet (fit.py). 'registered': true means the render is already 1024 x 1536 in the guide's frame (ref-idol-frame.png / ref-idol-shapes.png) and is used as it is. Otherwise 'mode' warps it: 'outline' row by row onto the idol's silhouette, 'window' row by row onto the tongue window, 'landmarks' one scale across with rows matched, 'box' scaled whole into a box of the guide frame (px). 'rows' pair a row of the render (as a share of its height) with a row of the guide frame (px), read off the render by eye.",
+  "goblin": {
+    "registered": true
+  },
+  "skeleton": {
+    "registered": true
+  },
+  "tongue": {
+    "registered": true
+  },
+  "_gemini": {
+    "_": "The fits the Gemini renders needed (goblin-gemini.png, skeleton-gemini.png, tongue-gemini.png): to go back to one, copy it over <name>.png and put its entry here back under <name>.",
+    "goblin": {
+      "registered": false,
+      "mode": "outline",
+      "rows": [
+        [
+          0.0537,
+          296
+        ],
+        [
+          0.2051,
+          520
+        ],
+        [
+          0.293,
+          660
+        ],
+        [
+          0.9277,
+          1417
+        ]
+      ]
+    },
+    "skeleton": {
+      "registered": false,
+      "mode": "landmarks",
+      "across": 1.409,
+      "rows": [
+        [
+          0.0537,
+          296
+        ],
+        [
+          0.1563,
+          520
+        ],
+        [
+          0.2559,
+          680
+        ],
+        [
+          0.5762,
+          1010
+        ],
+        [
+          0.9424,
+          1417
+        ]
+      ]
+    },
+    "tongue": {
+      "registered": false,
+      "mode": "window",
+      "rows": [
+        [
+          0.7813,
+          1304
+        ]
+      ]
+    }
+  },
+  "portal-skull": {
+    "registered": true
+  },
+  "portal-howl": {
+    "registered": true
+  },
+  "portal-full": {
+    "registered": true
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "tongue": {
+    "content": "portal"
+  },
+  "front": {
+    "strokeMm": 22,
+    "gapMm": 1.4
+  },
+  "portal": {
+    "tunnel": {
+      "strokeMm": 16
+    }
+  },
+  "smoke": {
+    "loosen": 1.5
+  }
+}

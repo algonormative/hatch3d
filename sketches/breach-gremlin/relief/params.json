@@ -1,0 +1,2167 @@
+{
+    "seed": 7,
+    "edgeMm": 0.5,
+    "front": {
+        "scratch": {
+            "on": true,
+            "bareBelow": 0.42,
+            "litFrom": 0.5,
+            "litTo": 0.7,
+            "most": 0.46,
+            "tries": 260000,
+            "passes": 2,
+            "wanderMm": 0.4,
+            "cap": 0.445
+        },
+        "plateMm": 24,
+        "pitchMm": 1.3,
+        "contours": 0.8,
+        "cross": 0,
+        "bare": 0,
+        "bend": 46,
+        "soften": 4.5,
+        "swing": 1,
+        "contourMm": 1.5,
+        "rhythm": 0.6,
+        "rhythmEvery": 5,
+        "toneSpread": 0.8,
+        "fill": 1,
+        "minGap": 1.15,
+        "strokeMm": 9,
+        "gapMm": 1.6,
+        "flowShare": 1,
+        "hug": 1,
+        "lean": 0,
+        "face": {
+            "at": [
+                139.7,
+                142
+            ],
+            "size": [
+                62,
+                52
+            ],
+            "soften": 2.2,
+            "bend": 75,
+            "contourMm": 1.35
+        },
+        "outline": 0.6,
+        "outlineDark": 0.3,
+        "outlineMid": 0.5,
+        "halo": 1.6,
+        "facetHatch": 0.65,
+        "contour": {
+            "on": true,
+            "inset": 0.5,
+            "double": 1.0,
+            "doubleTo": 0.3,
+            "halo": 2.4,
+            "pieces": {
+                "silhouette": true,
+                "ears": true,
+                "horns": true,
+                "brow": true,
+                "eyes": true,
+                "nose": true,
+                "grin": true,
+                "tusks": true,
+                "arms": true,
+                "hands": true,
+                "plinth": true,
+                "tongue": true
+            },
+            "glitch": {
+                "blocks": 9,
+                "shift": 8,
+                "echoes": 2,
+                "tall": [
+                    6,
+                    13
+                ],
+                "at": [
+                    {
+                        "u0": 37.31557590700686,
+                        "u1": 60.68442409299314,
+                        "v0": 138.20865240207735,
+                        "v1": 145.0349386220691,
+                        "du": -7.656708217225969,
+                        "dv": 0,
+                        "kind": "copy"
+                    },
+                    {
+                        "u0": 188.4643826691324,
+                        "u1": 225.04149968380872,
+                        "v0": 138.07521602794228,
+                        "v1": 149.21890161911656,
+                        "du": 6.73141152318567,
+                        "dv": 0,
+                        "kind": "copy"
+                    },
+                    {
+                        "u0": 77.80366025553346,
+                        "u1": 107.24191657514572,
+                        "v0": 206.92028857138968,
+                        "v1": 214.25362795009306,
+                        "du": 6.338584857992828,
+                        "dv": 0,
+                        "kind": "move"
+                    },
+                    {
+                        "u0": 29.872210416080193,
+                        "u1": 55.127789585919814,
+                        "v0": 266.12189518365835,
+                        "v1": 276.37810481534166,
+                        "du": -9.005224802531302,
+                        "dv": 0,
+                        "kind": "move"
+                    },
+                    {
+                        "u0": 217.8998333533108,
+                        "u1": 243.94016664668916,
+                        "v0": 251.3422402946884,
+                        "v1": 263.37775970531163,
+                        "du": -6.336350585334003,
+                        "dv": 0,
+                        "kind": "move"
+                    },
+                    {
+                        "u0": 172.1523495689165,
+                        "u1": 198.91785212607496,
+                        "v0": 201.15838941661445,
+                        "v1": 213.12205989551535,
+                        "du": 6.258947370573878,
+                        "dv": 0,
+                        "kind": "move"
+                    },
+                    {
+                        "u0": 185.33276985995468,
+                        "u1": 210.36723014004525,
+                        "v0": 256.9108710255241,
+                        "v1": 265.5891289744759,
+                        "du": 8.69292208366096,
+                        "dv": 0,
+                        "kind": "move"
+                    },
+                    {
+                        "u0": 61.731079100444916,
+                        "u1": 96.66892089955509,
+                        "v0": 246.77756374671588,
+                        "v1": 259.6224362532841,
+                        "du": 8.320555053651333,
+                        "dv": 0,
+                        "kind": "move"
+                    },
+                    {
+                        "u0": 24.5475025773358,
+                        "u1": 61.93222283202525,
+                        "v0": 298.5034349356701,
+                        "v1": 306.0168396549688,
+                        "du": -9.81871784105897,
+                        "dv": 0,
+                        "kind": "move"
+                    }
+                ]
+            }
+        },
+        "shade": {
+            "on": true,
+            "mode": "darken",
+            "amount": 1,
+            "clear": 0.7,
+            "darken": {
+                "bareMm": 3,
+                "hintMm": 2.6,
+                "contourAt": 0.35
+            },
+            "zones": [
+                {
+                    "name": "crown's lower edge",
+                    "approach": "hatch",
+                    "strength": 0.55,
+                    "feather": 3,
+                    "region": [
+                        [
+                            100,
+                            112
+                        ],
+                        [
+                            180,
+                            112
+                        ],
+                        [
+                            180,
+                            120
+                        ],
+                        [
+                            100,
+                            121
+                        ]
+                    ],
+                    "angle": -15
+                },
+                {
+                    "name": "under the brow",
+                    "approach": "hatch",
+                    "strength": 0.85,
+                    "feather": 2.5,
+                    "region": [
+                        [
+                            83,
+                            136
+                        ],
+                        [
+                            123,
+                            133
+                        ],
+                        [
+                            129,
+                            142
+                        ],
+                        [
+                            122,
+                            149
+                        ],
+                        [
+                            90,
+                            150
+                        ],
+                        [
+                            81,
+                            146
+                        ]
+                    ],
+                    "angle": 25,
+                    "mirror": true,
+                    "mirrorStrength": 0.85,
+                    "pitchMm": 1.3
+                },
+                {
+                    "name": "round the eye",
+                    "approach": "contour",
+                    "strength": 0.6,
+                    "feather": 3,
+                    "region": [
+                        [
+                            86,
+                            150
+                        ],
+                        [
+                            126,
+                            148
+                        ],
+                        [
+                            130,
+                            158
+                        ],
+                        [
+                            120,
+                            162
+                        ],
+                        [
+                            92,
+                            162
+                        ],
+                        [
+                            84,
+                            157
+                        ]
+                    ],
+                    "mirror": true,
+                    "mirrorStrength": 0.75
+                },
+                {
+                    "name": "under the nose",
+                    "approach": "hatch",
+                    "strength": 0.5,
+                    "feather": 2.5,
+                    "region": [
+                        [
+                            124,
+                            179
+                        ],
+                        [
+                            156,
+                            179
+                        ],
+                        [
+                            153,
+                            186
+                        ],
+                        [
+                            127,
+                            186
+                        ]
+                    ],
+                    "angle": -30
+                },
+                {
+                    "name": "under the cheekbone",
+                    "approach": "contour",
+                    "strength": 0.6,
+                    "feather": 4,
+                    "region": [
+                        [
+                            80,
+                            163
+                        ],
+                        [
+                            114,
+                            165
+                        ],
+                        [
+                            117,
+                            177
+                        ],
+                        [
+                            100,
+                            184
+                        ],
+                        [
+                            88,
+                            187
+                        ],
+                        [
+                            78,
+                            176
+                        ]
+                    ],
+                    "mirror": true,
+                    "mirrorStrength": 0.8
+                },
+                {
+                    "name": "inner ear",
+                    "approach": "hatch",
+                    "strength": 0.85,
+                    "feather": 3,
+                    "region": [
+                        [
+                            50,
+                            121
+                        ],
+                        [
+                            72,
+                            132
+                        ],
+                        [
+                            77,
+                            150
+                        ],
+                        [
+                            64,
+                            153
+                        ]
+                    ],
+                    "angle": 65,
+                    "mirror": true,
+                    "mirrorStrength": 0.8,
+                    "pitchMm": 1.3
+                },
+                {
+                    "name": "under the jaw, left",
+                    "approach": "cross",
+                    "strength": 0.75,
+                    "feather": 3,
+                    "region": [
+                        [
+                            66,
+                            200
+                        ],
+                        [
+                            86,
+                            203
+                        ],
+                        [
+                            96,
+                            216
+                        ],
+                        [
+                            90,
+                            234
+                        ],
+                        [
+                            70,
+                            232
+                        ]
+                    ],
+                    "angle": 35,
+                    "pitchMm": 1.4
+                },
+                {
+                    "name": "under the jaw, right",
+                    "approach": "cross",
+                    "strength": 0.9,
+                    "feather": 3,
+                    "region": [
+                        [
+                            186,
+                            214
+                        ],
+                        [
+                            197,
+                            200
+                        ],
+                        [
+                            206,
+                            212
+                        ],
+                        [
+                            202,
+                            234
+                        ],
+                        [
+                            182,
+                            232
+                        ]
+                    ],
+                    "angle": 145,
+                    "pitchMm": 1.4
+                },
+                {
+                    "name": "armpit, left",
+                    "approach": "cross",
+                    "strength": 0.7,
+                    "feather": 3,
+                    "region": [
+                        [
+                            73,
+                            212
+                        ],
+                        [
+                            86,
+                            212
+                        ],
+                        [
+                            86,
+                            256
+                        ],
+                        [
+                            71,
+                            256
+                        ]
+                    ],
+                    "angle": 60,
+                    "pitchMm": 1.4
+                },
+                {
+                    "name": "armpit, right",
+                    "approach": "cross",
+                    "strength": 0.9,
+                    "feather": 3,
+                    "region": [
+                        [
+                            177,
+                            212
+                        ],
+                        [
+                            193,
+                            212
+                        ],
+                        [
+                            193,
+                            256
+                        ],
+                        [
+                            177,
+                            256
+                        ]
+                    ],
+                    "angle": 120,
+                    "pitchMm": 1.4
+                },
+                {
+                    "name": "under the shoulder",
+                    "approach": "hatch",
+                    "strength": 0.75,
+                    "feather": 3,
+                    "region": [
+                        [
+                            44,
+                            246
+                        ],
+                        [
+                            90,
+                            246
+                        ],
+                        [
+                            90,
+                            257
+                        ],
+                        [
+                            44,
+                            258
+                        ]
+                    ],
+                    "angle": 10,
+                    "mirror": true,
+                    "mirrorStrength": 0.8,
+                    "pitchMm": 1.3
+                },
+                {
+                    "name": "under the hand",
+                    "approach": "hatch",
+                    "strength": 0.75,
+                    "feather": 3,
+                    "region": [
+                        [
+                            42,
+                            290
+                        ],
+                        [
+                            92,
+                            290
+                        ],
+                        [
+                            92,
+                            302
+                        ],
+                        [
+                            42,
+                            302
+                        ]
+                    ],
+                    "angle": -10,
+                    "mirror": true,
+                    "mirrorStrength": 0.8,
+                    "pitchMm": 1.3
+                },
+                {
+                    "name": "under the knee",
+                    "approach": "hatch",
+                    "strength": 0.7,
+                    "feather": 3,
+                    "region": [
+                        [
+                            44,
+                            332
+                        ],
+                        [
+                            90,
+                            332
+                        ],
+                        [
+                            90,
+                            343
+                        ],
+                        [
+                            44,
+                            343
+                        ]
+                    ],
+                    "angle": 15,
+                    "mirror": true,
+                    "mirrorStrength": 0.7,
+                    "pitchMm": 1.3
+                },
+                {
+                    "name": "head, right side",
+                    "approach": "denser",
+                    "strength": 0.8,
+                    "feather": 8,
+                    "region": [
+                        [
+                            172,
+                            118
+                        ],
+                        [
+                            198,
+                            124
+                        ],
+                        [
+                            208,
+                            160
+                        ],
+                        [
+                            194,
+                            186
+                        ],
+                        [
+                            176,
+                            180
+                        ]
+                    ]
+                },
+                {
+                    "name": "body and arm, right side",
+                    "approach": "denser",
+                    "strength": 0.8,
+                    "feather": 10,
+                    "region": [
+                        [
+                            196,
+                            205
+                        ],
+                        [
+                            236,
+                            212
+                        ],
+                        [
+                            242,
+                            250
+                        ],
+                        [
+                            240,
+                            340
+                        ],
+                        [
+                            205,
+                            340
+                        ],
+                        [
+                            194,
+                            300
+                        ]
+                    ]
+                },
+                {
+                    "name": "plinth, under the top step",
+                    "approach": "hatch",
+                    "strength": 0.45,
+                    "feather": 2,
+                    "region": [
+                        [
+                            44,
+                            357
+                        ],
+                        [
+                            236,
+                            357
+                        ],
+                        [
+                            236,
+                            363
+                        ],
+                        [
+                            44,
+                            363
+                        ]
+                    ],
+                    "angle": 0
+                },
+                {
+                    "name": "plinth, right face",
+                    "approach": "hatch",
+                    "strength": 0.55,
+                    "feather": 2.5,
+                    "region": [
+                        [
+                            222,
+                            345
+                        ],
+                        [
+                            238,
+                            345
+                        ],
+                        [
+                            238,
+                            388
+                        ],
+                        [
+                            222,
+                            388
+                        ]
+                    ],
+                    "angle": 75
+                }
+            ],
+            "light": [
+                {
+                    "name": "forehead, left of the middle",
+                    "approach": "denser",
+                    "strength": 0.8,
+                    "feather": 8,
+                    "region": [
+                        [
+                            96,
+                            117
+                        ],
+                        [
+                            140,
+                            115
+                        ],
+                        [
+                            140,
+                            133
+                        ],
+                        [
+                            100,
+                            137
+                        ],
+                        [
+                            90,
+                            131
+                        ]
+                    ]
+                },
+                {
+                    "name": "forehead, right of the middle",
+                    "approach": "denser",
+                    "strength": 0.5,
+                    "feather": 8,
+                    "region": [
+                        [
+                            140,
+                            115
+                        ],
+                        [
+                            176,
+                            117
+                        ],
+                        [
+                            178,
+                            131
+                        ],
+                        [
+                            140,
+                            133
+                        ]
+                    ]
+                },
+                {
+                    "name": "temple, left",
+                    "approach": "denser",
+                    "strength": 0.8,
+                    "feather": 6,
+                    "region": [
+                        [
+                            76,
+                            120
+                        ],
+                        [
+                            98,
+                            122
+                        ],
+                        [
+                            96,
+                            146
+                        ],
+                        [
+                            80,
+                            148
+                        ],
+                        [
+                            74,
+                            136
+                        ]
+                    ]
+                },
+                {
+                    "name": "outer ear, left",
+                    "approach": "denser",
+                    "strength": 0.7,
+                    "feather": 5,
+                    "region": [
+                        [
+                            43,
+                            113
+                        ],
+                        [
+                            60,
+                            121
+                        ],
+                        [
+                            66,
+                            146
+                        ],
+                        [
+                            52,
+                            140
+                        ]
+                    ]
+                },
+                {
+                    "name": "shoulder and upper arm, left",
+                    "approach": "denser",
+                    "strength": 0.85,
+                    "feather": 8,
+                    "region": [
+                        [
+                            46,
+                            205
+                        ],
+                        [
+                            86,
+                            205
+                        ],
+                        [
+                            86,
+                            243
+                        ],
+                        [
+                            44,
+                            243
+                        ]
+                    ]
+                },
+                {
+                    "name": "hand, top, left",
+                    "approach": "denser",
+                    "strength": 0.8,
+                    "feather": 6,
+                    "region": [
+                        [
+                            42,
+                            258
+                        ],
+                        [
+                            90,
+                            258
+                        ],
+                        [
+                            90,
+                            286
+                        ],
+                        [
+                            42,
+                            286
+                        ]
+                    ]
+                },
+                {
+                    "name": "knee, top, left",
+                    "approach": "denser",
+                    "strength": 0.8,
+                    "feather": 6,
+                    "region": [
+                        [
+                            44,
+                            303
+                        ],
+                        [
+                            90,
+                            303
+                        ],
+                        [
+                            90,
+                            328
+                        ],
+                        [
+                            44,
+                            328
+                        ]
+                    ]
+                },
+                {
+                    "name": "plinth, top step, left",
+                    "approach": "denser",
+                    "strength": 0.5,
+                    "feather": 4,
+                    "region": [
+                        [
+                            44,
+                            343
+                        ],
+                        [
+                            120,
+                            343
+                        ],
+                        [
+                            120,
+                            355
+                        ],
+                        [
+                            44,
+                            355
+                        ]
+                    ]
+                }
+            ],
+            "fromTone": {
+                "on": false,
+                "below": 0.45,
+                "amount": 0.6,
+                "approach": "denser",
+                "angle": 45
+            }
+        }
+    },
+    "skeleton": {
+        "plateMm": 14,
+        "pitchMm": 1.35,
+        "contours": 0.3,
+        "cross": 0.28,
+        "bare": 0.05,
+        "bend": 40,
+        "soften": 1.6,
+        "swing": 1,
+        "contourMm": 1.35,
+        "rhythm": 0.3,
+        "rhythmEvery": 5,
+        "toneSpread": 0.7,
+        "fill": 0,
+        "minGap": 1.3,
+        "strokeMm": 0,
+        "gapMm": 0,
+        "flowShare": 0.6,
+        "hug": 1,
+        "lean": 0
+    },
+    "tongue": {
+        "content": "tongue",
+        "plateMm": 60,
+        "pitchMm": 1.35,
+        "contours": 1,
+        "cross": 0,
+        "bare": 0,
+        "bend": 34,
+        "soften": 2.5,
+        "swing": 0.5,
+        "contourMm": 1.4,
+        "rhythm": 0.4,
+        "rhythmEvery": 6,
+        "toneSpread": 0.6,
+        "fill": 1,
+        "minGap": 1.3,
+        "strokeMm": 0,
+        "gapMm": 0,
+        "flowShare": 0.4,
+        "hug": 0.4,
+        "lean": 1,
+        "foldSag": 5,
+        "foldShade": 0.6,
+        "parts": {
+            "on": true,
+            "shape": [
+                [
+                    85,
+                    186
+                ],
+                [
+                    112,
+                    193.5
+                ],
+                [
+                    139.7,
+                    197.5
+                ],
+                [
+                    160,
+                    193
+                ],
+                [
+                    176.5,
+                    188.5
+                ],
+                [
+                    176.8,
+                    250
+                ],
+                [
+                    177,
+                    310
+                ],
+                [
+                    176,
+                    323
+                ],
+                [
+                    176.5,
+                    332
+                ],
+                [
+                    181,
+                    338.5
+                ],
+                [
+                    188,
+                    344
+                ],
+                [
+                    191,
+                    350.5
+                ],
+                [
+                    189.5,
+                    356.5
+                ],
+                [
+                    188,
+                    361
+                ],
+                [
+                    190.5,
+                    366
+                ],
+                [
+                    193.5,
+                    373
+                ],
+                [
+                    192,
+                    380
+                ],
+                [
+                    188.5,
+                    385.5
+                ],
+                [
+                    190.5,
+                    391
+                ],
+                [
+                    192.5,
+                    397.5
+                ],
+                [
+                    190,
+                    405
+                ],
+                [
+                    182,
+                    411.5
+                ],
+                [
+                    170,
+                    415.5
+                ],
+                [
+                    157,
+                    416
+                ],
+                [
+                    143,
+                    413.5
+                ],
+                [
+                    128,
+                    409
+                ],
+                [
+                    114,
+                    403.5
+                ],
+                [
+                    103,
+                    397.5
+                ],
+                [
+                    97.5,
+                    392
+                ],
+                [
+                    95.5,
+                    387
+                ],
+                [
+                    89.5,
+                    381.5
+                ],
+                [
+                    83.5,
+                    375
+                ],
+                [
+                    82,
+                    368.5
+                ],
+                [
+                    85.5,
+                    363.5
+                ],
+                [
+                    89.5,
+                    358.5
+                ],
+                [
+                    88,
+                    353.5
+                ],
+                [
+                    84.5,
+                    348.5
+                ],
+                [
+                    83.5,
+                    342.5
+                ],
+                [
+                    85.5,
+                    334
+                ],
+                [
+                    85.7,
+                    323
+                ],
+                [
+                    85,
+                    310
+                ],
+                [
+                    84.3,
+                    250
+                ]
+            ],
+            "groove": 0,
+            "papillae": {
+                "count": 220,
+                "falloff": 3,
+                "lengthMm": 2
+            },
+            "highlights": [
+                [
+                    88,
+                    236,
+                    88.3,
+                    296,
+                    2.2
+                ],
+                [
+                    173.5,
+                    262,
+                    173.5,
+                    312,
+                    2.2
+                ]
+            ],
+            "texture": {
+                "on": true,
+                "bandMm": 11,
+                "falloff": 1.5,
+                "pitchMm": 2.2,
+                "apartMm": 1.5,
+                "roundMm": 16,
+                "sag": 0.55,
+                "fold": 1,
+                "hem": [
+                    [
+                        78,
+                        352
+                    ],
+                    [
+                        100,
+                        357
+                    ],
+                    [
+                        128,
+                        359
+                    ],
+                    [
+                        158,
+                        357.5
+                    ],
+                    [
+                        178,
+                        353
+                    ],
+                    [
+                        190,
+                        348
+                    ]
+                ],
+                "bulgeMm": 12,
+                "foldMm": 9,
+                "landX": 128,
+                "foldAt": [
+                    190,
+                    347
+                ],
+                "creases": 0,
+                "creaseMm": 22,
+                "caps": [
+                    [
+                        160,
+                        416
+                    ]
+                ],
+                "capMm": 26,
+                "capRings": 3,
+                "strokeMm": 12,
+                "gapMm": 1.3,
+                "tunnelUnder": 0.6,
+                "bowMm": 6.5
+            },
+            "place": [
+                [
+                    85,
+                    186
+                ],
+                [
+                    112,
+                    193.5
+                ],
+                [
+                    139.7,
+                    197.5
+                ],
+                [
+                    160,
+                    193
+                ],
+                [
+                    176.5,
+                    188.5
+                ],
+                [
+                    176.8,
+                    250
+                ],
+                [
+                    177,
+                    310
+                ],
+                [
+                    179,
+                    334
+                ],
+                [
+                    185,
+                    348
+                ],
+                [
+                    198,
+                    356
+                ],
+                [
+                    216,
+                    360
+                ],
+                [
+                    230,
+                    364.5
+                ],
+                [
+                    238,
+                    371
+                ],
+                [
+                    240,
+                    379
+                ],
+                [
+                    235,
+                    386
+                ],
+                [
+                    221,
+                    389.5
+                ],
+                [
+                    190,
+                    390
+                ],
+                [
+                    150,
+                    390.5
+                ],
+                [
+                    110,
+                    390.5
+                ],
+                [
+                    80,
+                    390
+                ],
+                [
+                    66,
+                    387
+                ],
+                [
+                    61,
+                    381
+                ],
+                [
+                    65,
+                    374
+                ],
+                [
+                    74,
+                    366
+                ],
+                [
+                    80,
+                    354
+                ],
+                [
+                    83.5,
+                    334
+                ],
+                [
+                    85,
+                    310
+                ],
+                [
+                    84.3,
+                    250
+                ]
+            ],
+            "steps": {
+                "on": true,
+                "gatherMm": 14,
+                "hang": 0.45,
+                "lit": 0.02,
+                "riser": 0.5,
+                "tail": 0.75,
+                "lines": 3,
+                "squashMm": 2.0,
+                "steps": [
+                    {
+                        "crease": 334,
+                        "lip": 345,
+                        "bow": 8,
+                        "cx": 131,
+                        "half": 50,
+                        "shift": 5
+                    },
+                    {
+                        "crease": 356,
+                        "lip": 366,
+                        "bow": 8,
+                        "cx": 138,
+                        "half": 52,
+                        "shift": -6
+                    },
+                    {
+                        "crease": 382.5,
+                        "lip": 393,
+                        "bow": 7,
+                        "cx": 143,
+                        "half": 46,
+                        "shift": 4
+                    }
+                ],
+                "plinth": {
+                    "edges": [
+                        345.8,
+                        361,
+                        364.5
+                    ],
+                    "fallMm": 9,
+                    "most": 0.42,
+                    "shadow": [
+                        [
+                            12,
+                            6
+                        ],
+                        [
+                            13,
+                            6
+                        ],
+                        [
+                            16,
+                            11
+                        ]
+                    ]
+                },
+                "fringeMm": 1.5
+            },
+            "root": {
+                "on": true,
+                "top": [
+                    [
+                        104,
+                        240
+                    ],
+                    [
+                        107,
+                        231
+                    ],
+                    [
+                        110.5,
+                        223
+                    ],
+                    [
+                        114.5,
+                        216
+                    ],
+                    [
+                        119,
+                        210
+                    ],
+                    [
+                        124,
+                        205.5
+                    ],
+                    [
+                        130,
+                        202.3
+                    ],
+                    [
+                        136,
+                        201.2
+                    ],
+                    [
+                        142,
+                        202.3
+                    ],
+                    [
+                        148,
+                        205.5
+                    ],
+                    [
+                        153,
+                        210
+                    ],
+                    [
+                        157,
+                        216
+                    ],
+                    [
+                        160.5,
+                        223
+                    ],
+                    [
+                        163.5,
+                        231
+                    ],
+                    [
+                        166,
+                        240
+                    ]
+                ],
+                "most": 0.5,
+                "fadeMm": 17,
+                "arcs": [
+                    2.2,
+                    4.2,
+                    5.8,
+                    7.0
+                ],
+                "outline": [
+                    198,
+                    228
+                ],
+                "inkMm": 14
+            },
+            "side": {
+                "on": true,
+                "at": 1,
+                "from": 199,
+                "fullAt": 268,
+                "to": 334,
+                "widthMm": 8,
+                "pitchMm": [
+                    1.3,
+                    2.4
+                ],
+                "riseMm": 0.3,
+                "edgeShare": 0.95,
+                "hatch": false
+            }
+        },
+        "light": {
+            "on": true,
+            "from": [
+                -1,
+                -1
+            ],
+            "flank": {
+                "widthMm": 15,
+                "pitchMm": 1.4,
+                "over": "tunnel",
+                "boneShare": 0.5
+            },
+            "rimMm": 1.6,
+            "rimLight": 0.5,
+            "strength": 1,
+            "pitchMm": 1.6,
+            "zones": [
+                {
+                    "name": "under the drape",
+                    "region": [
+                        [
+                            100,
+                            224
+                        ],
+                        [
+                            135.5,
+                            232
+                        ],
+                        [
+                            171,
+                            224
+                        ],
+                        [
+                            173,
+                            238
+                        ],
+                        [
+                            135.5,
+                            246
+                        ],
+                        [
+                            98,
+                            238
+                        ]
+                    ],
+                    "strength": 0.55,
+                    "feather": 4
+                }
+            ]
+        }
+    },
+    "escape": {
+        "on": true,
+        "plates": {
+            "plateMm": 26,
+            "pitchMm": 1.4,
+            "cross": 0.08,
+            "contours": 0,
+            "bare": 0,
+            "bend": 30,
+            "toneSpread": 0.9,
+            "light": 1.1,
+            "minRun": 2.2
+        },
+        "shadePitch": 1.45,
+        "shadeLean": 0.5,
+        "haloMm": 1.1,
+        "bareAbove": 0.5,
+        "bareFist": 0.5,
+        "cracks": {
+            "count": 11,
+            "lengthMm": [
+                80,
+                210
+            ],
+            "jag": 0.6,
+            "fork": 0.55,
+            "arcs": 0,
+            "widthMm": 10
+        },
+        "shock": {
+            "count": 0,
+            "strokeMm": 16,
+            "gapMm": 1.4
+        },
+        "scratch": {
+            "near": 0.42,
+            "far": 0.17,
+            "fist": 0.42,
+            "reachMm": 15,
+            "bone": 0.4,
+            "shadow": 0.6,
+            "haloMm": 0.9,
+            "tries": 260000,
+            "passes": 2,
+            "wanderMm": 0.5,
+            "penMm": 0.55,
+            "cap": 0.405
+        },
+        "window": {
+            "bareAbove": 0.52,
+            "shadow": 0.85,
+            "cap": 0.615,
+            "tunnel": 0.42,
+            "band": 0.95,
+            "foot": 362,
+            "footShare": 0.6,
+            "rim": 0.36,
+            "rimFall": 1.1
+        },
+        "swirl": {
+            "arms": 54,
+            "slant": 1.0,
+            "from": 30,
+            "wobble": 0.12,
+            "strokeMm": 13,
+            "gapMm": 1.8,
+            "apartMm": 2.2,
+            "windowMm": 2
+        }
+    },
+    "portal": {
+        "source": "howl",
+        "scale": 0.55,
+        "at": [
+            0.5,
+            0.36
+        ],
+        "rim": 6,
+        "vanish": [
+            0.5,
+            0.36
+        ],
+        "minGap": 1.3,
+        "tunnel": {
+            "depth": 7,
+            "spokes": 28,
+            "twist": 0.5,
+            "tall": 1.5,
+            "wobble": 0.1,
+            "strokeMm": 14,
+            "gapMm": 1.6,
+            "spiral": 1
+        },
+        "figure": {
+            "plateMm": 6.5,
+            "pitchMm": 1.05,
+            "cross": 0.1,
+            "contours": 0,
+            "bare": 0.04,
+            "bend": 5
+        },
+        "close": {
+            "scale": 0.85,
+            "rotate": -6,
+            "flip": false,
+            "focus": [
+                198,
+                168
+            ],
+            "at": [
+                0.5,
+                0.42
+            ]
+        },
+        "codex": {
+            "scale": 0.78,
+            "at": [
+                0.5,
+                0.42
+            ],
+            "focus": [
+                139.7,
+                182
+            ],
+            "across": 185,
+            "cropBelow": 298.5
+        },
+        "texture": {
+            "plateMm": 9,
+            "pitchMm": 1.4,
+            "contours": 0.75,
+            "cross": 0.15,
+            "bare": 0,
+            "bend": 14,
+            "soften": 1.6,
+            "hug": 1,
+            "contourMm": 1.35,
+            "toneSpread": 0.9,
+            "light": 1.5,
+            "fill": 1,
+            "minRun": 1.5,
+            "teeth": true
+        },
+        "damage": {
+            "sliceDeg": 9,
+            "slices": 1,
+            "shift": 5,
+            "sliceMin": 3.6,
+            "sliceMax": 4.4,
+            "blocks": 1,
+            "far": 9,
+            "sliceAt": [
+                -0.45
+            ],
+            "rails": [
+                true
+            ],
+            "inside": [
+                false
+            ]
+        },
+        "clarity": 0.75,
+        "dark": 0.27,
+        "shadePitch": 1.6,
+        "howl": {
+            "scale": 1.0,
+            "at": [
+                0.47,
+                0.448
+            ],
+            "focus": [
+                130,
+                175
+            ],
+            "across": 220,
+            "mouth": [
+                190,
+                198
+            ],
+            "vanishAtMouth": true,
+            "dark": 0.25,
+            "shadePitch": 1.45,
+            "edgeMm": 0.6,
+            "teeth": [
+                {
+                    "gum": [
+                        [
+                            149.3,
+                            181.7
+                        ],
+                        [
+                            160.5,
+                            167.1
+                        ],
+                        [
+                            173.9,
+                            153.7
+                        ],
+                        [
+                            191.2,
+                            141.7
+                        ],
+                        [
+                            209.9,
+                            134.3
+                        ],
+                        [
+                            228.5,
+                            132.4
+                        ],
+                        [
+                            240,
+                            136.4
+                        ]
+                    ],
+                    "count": 9,
+                    "height": 15.5
+                },
+                {
+                    "gum": [
+                        [
+                            153.8,
+                            223.1
+                        ],
+                        [
+                            163.2,
+                            236.4
+                        ],
+                        [
+                            179.2,
+                            249.8
+                        ],
+                        [
+                            199.2,
+                            260.5
+                        ],
+                        [
+                            219.2,
+                            264.5
+                        ],
+                        [
+                            235.2,
+                            260.5
+                        ],
+                        [
+                            243.2,
+                            245.8
+                        ]
+                    ],
+                    "count": 9,
+                    "height": 13.3
+                }
+            ],
+            "plates": {
+                "plateMm": 10,
+                "pitchMm": 1.3,
+                "cross": 0.25,
+                "contours": 0.2,
+                "bare": 0,
+                "bend": 12,
+                "toneSpread": 0.9,
+                "light": 1.3,
+                "minRun": 2.0
+            },
+            "spine": [
+                {
+                    "path": [
+                        [
+                            118,
+                            228
+                        ],
+                        [
+                            113,
+                            300
+                        ],
+                        [
+                            112,
+                            374.4
+                        ],
+                        [
+                            122,
+                            440
+                        ],
+                        [
+                            139,
+                            505
+                        ],
+                        [
+                            141,
+                            570
+                        ],
+                        [
+                            132,
+                            640
+                        ]
+                    ],
+                    "count": 17,
+                    "width": 24,
+                    "process": 10,
+                    "shrink": 0.2
+                }
+            ],
+            "crop": [
+                [
+                    3,
+                    230
+                ],
+                [
+                    83,
+                    230
+                ],
+                [
+                    110,
+                    222
+                ],
+                [
+                    120.5,
+                    247
+                ],
+                [
+                    152.5,
+                    268.5
+                ],
+                [
+                    190,
+                    298
+                ],
+                [
+                    216.5,
+                    308
+                ],
+                [
+                    276,
+                    308
+                ]
+            ],
+            "ribs": [],
+            "haloMm": 1.8
+        },
+        "swirl": {
+            "hold": 22,
+            "widthMm": 14,
+            "bands": 4,
+            "twistDeg": 7,
+            "slices": [
+                {
+                    "at": 75,
+                    "deg": 6,
+                    "thick": 6,
+                    "shift": 6,
+                    "turn": 5
+                },
+                {
+                    "at": 332,
+                    "deg": -5,
+                    "thick": 5,
+                    "shift": -5,
+                    "turn": -4
+                }
+            ],
+            "ghost": {
+                "on": true,
+                "scale": 1.08,
+                "deg": -20,
+                "hatchMm": 2.2
+            }
+        }
+    },
+    "flow": {
+        "warp": 7,
+        "scale": 46,
+        "core": 0.4,
+        "eddies": 14,
+        "eddyTurn": 1.3,
+        "eddyMm": 13
+    },
+    "smoke": {
+        "edge": 0.55,
+        "gather": 1.6,
+        "converge": 1.1,
+        "plumes": 4,
+        "curl": 1.2,
+        "rise": 6,
+        "loosen": 2.5,
+        "stream": 18,
+        "step": 0.25,
+        "plumeLines": 12,
+        "plumeLane": 4,
+        "plumeThin": 1
+    },
+    "glitch": {
+        "blocks": 3,
+        "far": 14,
+        "deg": 0
+    },
+    "contrast": {
+        "background": 0.4,
+        "plumes": 0.35,
+        "streams": 0.35,
+        "gremlin": 1.45,
+        "halo": 0.6
+    },
+    "crownDrop": 10,
+    "micronApart": 1.25,
+    "preview": {
+        "widths": {
+            "black": 0.55
+        }
+    },
+    "mouth": {
+        "on": true,
+        "upperLip": [
+            [
+                80,
+                181
+            ],
+            [
+                92,
+                184
+            ],
+            [
+                110,
+                186.5
+            ],
+            [
+                139.7,
+                187.5
+            ],
+            [
+                169,
+                186.5
+            ],
+            [
+                187,
+                184
+            ],
+            [
+                199.4,
+                181
+            ]
+        ],
+        "lowerLip": [
+            [
+                80,
+                181
+            ],
+            [
+                84,
+                196
+            ],
+            [
+                94,
+                211
+            ],
+            [
+                110,
+                220.5
+            ],
+            [
+                135.5,
+                225
+            ],
+            [
+                161,
+                220.5
+            ],
+            [
+                180,
+                212
+            ],
+            [
+                193,
+                197
+            ],
+            [
+                199.4,
+                181
+            ]
+        ],
+        "hump": {
+            "on": true,
+            "cutY": 300,
+            "peak": [
+                136,
+                191
+            ],
+            "halfWidth": [
+                10,
+                10
+            ],
+            "domeMm": 3,
+            "sides": {
+                "left": [
+                    [
+                        122.5,
+                        199
+                    ],
+                    [
+                        118,
+                        202
+                    ],
+                    [
+                        114,
+                        206.5
+                    ],
+                    [
+                        110.2,
+                        212
+                    ],
+                    [
+                        106.6,
+                        218.5
+                    ],
+                    [
+                        103,
+                        226
+                    ],
+                    [
+                        99.6,
+                        235
+                    ],
+                    [
+                        96.3,
+                        245
+                    ],
+                    [
+                        93.2,
+                        256
+                    ],
+                    [
+                        90.3,
+                        268
+                    ],
+                    [
+                        87.8,
+                        280
+                    ],
+                    [
+                        85.8,
+                        292
+                    ]
+                ],
+                "right": [
+                    [
+                        150,
+                        199
+                    ],
+                    [
+                        154,
+                        202
+                    ],
+                    [
+                        158,
+                        206.5
+                    ],
+                    [
+                        161.3,
+                        212
+                    ],
+                    [
+                        164.3,
+                        218.5
+                    ],
+                    [
+                        167,
+                        226
+                    ],
+                    [
+                        169.6,
+                        235
+                    ],
+                    [
+                        171.8,
+                        245
+                    ],
+                    [
+                        173.6,
+                        256
+                    ],
+                    [
+                        175,
+                        268
+                    ],
+                    [
+                        176,
+                        280
+                    ],
+                    [
+                        176.6,
+                        296
+                    ]
+                ]
+            }
+        },
+        "teeth": {
+            "count": 4,
+            "from": 108,
+            "to": 166,
+            "widthMm": 11,
+            "tipShare": 0.5,
+            "lengthMm": [
+                17,
+                21
+            ],
+            "tuckMm": -1.0,
+            "hatchMm": 1.2,
+            "shadeShare": 0.35,
+            "fangs": {
+                "at": [
+                    99,
+                    174.5
+                ],
+                "widthMm": 8,
+                "lengthMm": 25,
+                "tipShare": 0.15
+            },
+            "each": {
+                "widthMm": [
+                    8,
+                    13.5,
+                    12,
+                    7
+                ],
+                "lengthMm": [
+                    13,
+                    22,
+                    20,
+                    10
+                ],
+                "tilt": [
+                    -4,
+                    2,
+                    -2,
+                    6
+                ],
+                "tipShare": [
+                    0.45,
+                    0.5,
+                    0.5,
+                    0.7
+                ]
+            }
+        },
+        "lower": [
+            {
+                "at": [
+                    90,
+                    205
+                ],
+                "widthMm": 6,
+                "heightMm": 8
+            },
+            {
+                "at": [
+                    183,
+                    208.5
+                ],
+                "widthMm": 7.5,
+                "heightMm": 10.5
+            }
+        ],
+        "shadow": {
+            "bandMm": 9,
+            "pitchMm": 1.4,
+            "angle": -28,
+            "lipBandMm": 6,
+            "lipAngle": 24,
+            "groove": {
+                "x": 136,
+                "drift": -4,
+                "lengthMm": 42,
+                "apartMm": 1.5
+            },
+            "lipCreaseMm": 2.5
+        }
+    }
+}
