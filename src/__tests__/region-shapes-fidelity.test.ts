@@ -1275,7 +1275,9 @@ describe("a candidate field too dense to refine window-by-window escalates", () 
           ).toBe(false);
         }
       }
-    });
+      // 4 panels take ~6s locally and once hit the 30s default on the cloud
+      // runner (vault-3o9kb), so this sweep gets its own ceiling.
+    }, 120_000);
 
     it.each([1, 2, 3, 4])("costs about one panel's work per panel — %s panel(s)", (n) => {
       // Measured: 186 / 387 / 406 / 538ms — the point being that the total
@@ -1467,8 +1469,15 @@ describe("cluster decomposition is a no-op on single-cluster drawings", () => {
  * raster, and the whole call still resolves in well under a millisecond. The
  * dense-lattice fixture above carries the same ceiling for the case that *does*
  * pay: 3 136 candidates, a spent budget and ~160 ring substitutions.
+ *
+ * The cloud routine runner (linux x64, shared CPU, full suite in parallel) is
+ * far slower: the `occupied` star field measured 340–710ms there across
+ * October and November against the old 250ms ceiling (vault-3o9kb). 1 500ms
+ * sits about 2x above the worst cloud reading and is still ~50x the dev-machine
+ * time, so an accidental quadratic (hundreds of times over, on 576 segments)
+ * still trips it.
  */
-const RESOLVE_BUDGET_MS = 250;
+const RESOLVE_BUDGET_MS = 1500;
 
 describe("cost — the adaptive grid stays bounded on fine-detail geometry", () => {
   it.each(["outline", "occupied"] as const)(
