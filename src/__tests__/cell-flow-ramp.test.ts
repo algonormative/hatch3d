@@ -17,9 +17,19 @@ function gen(override: Record<string, unknown> = {}): Pt[][] {
   return cellFlowGradient.generate({ width: W, height: H, values: { ...defs, ...override } });
 }
 
-/** Stable digest of a whole generate() result. */
+/**
+ * Stable digest of a whole generate() result.
+ *
+ * Coordinates are rounded to 6 decimals before hashing. V8's math builtins can
+ * differ in the last ulp between CPU architectures, so the raw-float digest of
+ * the same generate() call came out 53abcf4e… on arm64 and 345d9467… on linux
+ * x64 (the cloud routine runner): same line count, same geometry to well under
+ * a micron. Rounding keeps the guard byte-strict about the geometry while
+ * ignoring that last-bit noise (vault-3o9kb).
+ */
 function digest(lines: Pt[][]): string {
-  return createHash("sha256").update(JSON.stringify(lines)).digest("hex");
+  const rounded = lines.map((l) => l.map((p) => [Number(p.x.toFixed(6)), Number(p.y.toFixed(6))]));
+  return createHash("sha256").update(JSON.stringify(rounded)).digest("hex");
 }
 
 /** Identity key for a polyline. First point, as the composition's contract implies. */
@@ -32,7 +42,8 @@ function firstPointKey(line: Pt[]): string {
 /**
  * Digests of `cellFlowGradient.generate()` captured from the composition as it
  * stood *before* `penCount`/`penIndex` existed (git 0f40940, via a detached
- * worktree). Adding the slicing controls must not perturb a single coordinate
+ * worktree; re-captured with the rounded digest from 0f40940 on both arm64 and
+ * x64, which agree). Adding the slicing controls must not perturb a single coordinate
  * of the single-pen render — these hashes are the mechanical proof, and a
  * failure here means the no-op path stopped being a no-op.
  */
@@ -40,22 +51,22 @@ const PRE_SLICING_DIGESTS: { values: Record<string, unknown>; lines: number; sha
   {
     values: {},
     lines: 1382,
-    sha256: "53abcf4e91a4f54c56ef078e267e86fc95c7b6a791d54ee7e3d19d5ca05fffdf",
+    sha256: "d462829c631fd624f33339d90a9a9c2136420c38016660385062de95943d6bab",
   },
   {
     values: { seed: 1234, cells: 11 },
     lines: 1181,
-    sha256: "c723f06ea22b28966a44316d7f3ebd62de6a4e18640c24425a077ab72d7511aa",
+    sha256: "00c596deffc6ed742a9e99649394e80cb0d5b3b989794cdf179712097927c8ad",
   },
   {
     values: { seed: 7, cells: 21, lineSpacing: 2.4, waveAmplitude: 14 },
     lines: 2331,
-    sha256: "5faa7326ca48c781c24c30abc1608494e9f51cf5b23394641e2e8fffdca05f7c",
+    sha256: "0e4c8e9953f0a5076798e0b4029fb2a5ee2a0be0b9378881bfdf39b10d985133",
   },
   {
     values: { outline: false, seed: 99 },
     lines: 1174,
-    sha256: "65ca482ec719a78f8dd81b7f7923e7372b0d7cd9e14b80f87b69b8b2095ba952",
+    sha256: "2d0ced05b592c4896d4a3e07f85712bf437b233714fd0e0fcbc62868244a0b1d",
   },
 ];
 
